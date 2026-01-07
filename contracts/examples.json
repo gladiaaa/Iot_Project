@@ -1,0 +1,49 @@
+{
+  "telemetry": {
+    "topic": "classroom/esp32-01/telemetry",
+    "payload": {
+      "deviceId": "esp32-01",
+      "ts": 1767788160,
+      "seq": 4737,
+      "tempC": 1.49,
+      "humPct": 45.4,
+      "batteryPct": 90,
+      "tempUnit": "C",
+      "tempValue": 1.49
+    }
+  },
+
+  "telemetry_fahrenheit": {
+    "topic": "classroom/esp32-02/telemetry",
+    "payload": {
+      "deviceId": "esp32-02",
+      "ts": 1767788160,
+      "seq": 4737,
+      "tempC": 1.75,
+      "humPct": 40.6,
+      "batteryPct": 90,
+      "tempUnit": "F",
+      "tempValue": 35.15
+    }
+  },
+
+  "status": {
+    "topic": "classroom/esp32-01/status",
+    "payload": {
+      "online": true,
+      "batteryPct": 90,
+      "uptime_s": 12456,
+      "fw": "1.0.0"
+    }
+  },
+
+  "event_example": {
+    "topic": "classroom/esp32-01/events",
+    "payload": {
+      "type": "button",
+      "button": "A",
+      "value": 1,
+      "ts": 1767788200
+    }
+  }
+}
