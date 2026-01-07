@@ -195,4 +195,6 @@
   .t{font-weight:900}
   .d{margin-top:6px;color:rgba(232,236,255,.75);font-size:13px}
   code{background:rgba(255,255,255,.06);padding:2px 6px;border-radius:8px;border:1px solid rgba(255,255,255,.10)}
+  select {color:#e8ecff;background-color:#0b1020;border: 1px solid rgba(255,255,255,.2);}
+
 </style>
